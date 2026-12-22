@@ -1,0 +1,46 @@
+C51 COMPILER V9.60.7.0   BLINK                                                             12/22/2026 19:34:59 PAGE 1   
+
+
+C51 COMPILER V9.60.7.0, COMPILATION OF MODULE BLINK
+OBJECT MODULE PLACED IN .\Objects\blink.obj
+COMPILER INVOKED BY: D:\Keil C51\C51\BIN\C51.EXE blink.c OPTIMIZE(8,SPEED) BROWSE DEBUG OBJECTEXTEND PRINT(.\Listings\bl
+                    -ink.lst) TABS(2) OBJECT(.\Objects\blink.obj)
+
+line level    source
+
+   1          #include <reg51.h>
+   2          
+   3          sbit LED = P1^0;    // Define P1.0 as LED pin (Active-Low)
+   4          
+   5          void delay(void) {
+   6   1          volatile unsigned int j;
+   7   1          unsigned char i;
+   8   1          for (i = 0; i < 105; i++) {
+   9   2              for (j = 0; j < 600; j++);
+  10   2          }
+  11   1      }
+  12          
+  13          void main(void) {
+  14   1          LED = 1;        // Start with LED OFF
+  15   1      
+  16   1          while (1) {
+  17   2              LED = 0;    // Turn LED ON (P1.0 = LOW)
+  18   2              delay();
+  19   2              LED = 1;    // Turn LED OFF (P1.0 = HIGH)
+  20   2              delay();
+  21   2          }
+  22   1      }
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =     44    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =   ----       2
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

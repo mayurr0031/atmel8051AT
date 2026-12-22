@@ -1,0 +1,81 @@
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                    12/22/2026  19:08:44  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22.4.0, INVOKED BY:
+D:\KEIL C51\C51\BIN\BL51.EXE .\Objects\8051-8bit-counter-timer-delay.obj TO .\Objects\practice02 PRINT (.\Listings\pract
+>> ice02.m51)
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  .\Objects\8051-8bit-counter-timer-delay.obj (8051_8BIT_COUNTER_TIMER_DELAY)
+  D:\KEIL C51\C51\LIB\C51S.LIB (?C_STARTUP)
+
+
+LINK MAP OF MODULE:  .\Objects\practice02 (8051_8BIT_COUNTER_TIMER_DELAY)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            IDATA   0008H     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+                    0003H     07FDH                  *** GAP ***
+            CODE    0800H     0016H     UNIT         ?PR?MAIN?8051_8BIT_COUNTER_TIMER_DELAY
+            CODE    0816H     000CH     UNIT         ?C_C51STARTUP
+
+
+
+OVERLAY MAP OF MODULE:   .\Objects\practice02 (8051_8BIT_COUNTER_TIMER_DELAY)
+
+
+SEGMENT
+  +--> CALLED SEGMENT
+---------------------
+?C_C51STARTUP
+  +--> ?PR?MAIN?8051_8BIT_COUNTER_TIMER_DELAY
+
+
+
+SYMBOL TABLE OF MODULE:  .\Objects\practice02 (8051_8BIT_COUNTER_TIMER_DELAY)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        8051_8BIT_COUNTER_TIMER_DELAY
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0090H         PUBLIC        P1
+  C:0800H         PUBLIC        main
+  D:0089H         PUBLIC        TMOD
+  D:008CH         PUBLIC        TH0
+  D:008AH         PUBLIC        TL0
+  B:0088H.4       PUBLIC        TR0
+  -------         PROC          MAIN
+  C:0800H         LINE#         3
+  C:0800H         LINE#         4
+BL51 BANKED LINKER/LOCATER V6.22.4.0                                                  12/22/2026  19:08:44  PAGE 2
+
+
+  C:0803H         LINE#         7
+  C:0806H         LINE#         8
+  C:0809H         LINE#         10
+  C:080BH         LINE#         11
+  C:080DH         LINE#         13
+  C:080FH         LINE#         15
+  C:080FH         LINE#         16
+  C:0814H         LINE#         17
+  -------         ENDPROC       MAIN
+  -------         ENDMOD        8051_8BIT_COUNTER_TIMER_DELAY
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 0016H BYTE ( 1%) *
+******************************************************************************
+
+Program Size: data=9.0 xdata=0 code=37
+LINK/LOCATE RUN COMPLETE.  0 WARNING(S),  0 ERROR(S)

@@ -1,0 +1,59 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="8051-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-84,-140" rotation="0" hflip="1" vflip="1" label="8051-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="12 MHz" Program="Objects/7segment.hex" Auto_Load="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Seven Segment" CircId="Seven Segment-2" mainComp="false" Show_id="false" Show_Val="false" Pos="96,-184" rotation="0" hflip="1" vflip="1" label="Seven Segment-2" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="true" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
+
+<item itemtype="Subcircuit" CircId="CD4511-3" mainComp="false" Show_id="true" Show_Val="false" Pos="4,-216" rotation="0" hflip="1" vflip="1" label="CD4511-3" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Rail" CircId="Rail-5" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-32,-168" rotation="90" hflip="1" vflip="1" label="Rail-5" idLabPos="-5,-10" labelrot="-90" valLabPos="-16.7232,7.47601" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-7" mainComp="false" Show_id="false" Show_Val="false" Pos="-116,-44" rotation="0" hflip="1" vflip="1" label="Ground-7" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-8" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="0,-80" rotation="90" hflip="1" vflip="1" label="Rail-8" idLabPos="-5,-10" labelrot="-90" valLabPos="-13.7712,3.93359" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-12" mainComp="false" Show_id="false" Show_Val="false" Pos="8,-92" rotation="0" hflip="1" vflip="1" label="Ground-12" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Node" CircId="Node-33" mainComp="false" Pos="-20,-168" />
+
+<item itemtype="Node" CircId="Node-34" mainComp="false" Pos="4,-108" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="CD4511-3-A" endpinid="Seven Segment-2-pin_a" pointList="44,-208,72,-208" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="CD4511-3-B" endpinid="Seven Segment-2-pin_b" pointList="44,-200,72,-200" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="CD4511-3-C" endpinid="Seven Segment-2-pin_c" pointList="44,-192,72,-192" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="CD4511-3-D" endpinid="Seven Segment-2-pin_d" pointList="44,-184,72,-184" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="CD4511-3-E" endpinid="Seven Segment-2-pin_e" pointList="44,-176,72,-176" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="CD4511-3-F" endpinid="Seven Segment-2-pin_f" pointList="44,-168,72,-168" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="CD4511-3-G" endpinid="Seven Segment-2-pin_g" pointList="44,-160,72,-160" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="CD4511-3-D2" endpinid="8051-1-PORT12" pointList="-4,-192,-116,-192,-116,-116,-92,-116" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="CD4511-3-D1" endpinid="8051-1-PORT11" pointList="-4,-200,-124,-200,-124,-124,-92,-124" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="CD4511-3-D0" endpinid="8051-1-PORT10" pointList="-4,-208,-132,-208,-132,-132,-92,-132" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="8051-1-RST" endpinid="Ground-7-Gnd" pointList="-92,-68,-116,-68,-116,-60" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="8051-1-PORTEEA" endpinid="Rail-8-outnod" pointList="-28,-60,0,-60,0,-64" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="CD4511-3-D3" endpinid="8051-1-PORT13" pointList="-4,-184,-108,-184,-108,-108,-92,-108" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="Node-33-1" endpinid="Rail-5-outnod" pointList="-20,-168,-20,-152,-32,-152" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="CD4511-3-!BL" endpinid="Node-33-0" pointList="-4,-168,-20,-168" />
+
+<item itemtype="Connector" uid="Connector-113" startpinid="Node-33-2" endpinid="CD4511-3-!LT" pointList="-20,-168,-20,-176,-4,-176" />
+
+<item itemtype="Connector" uid="Connector-115" startpinid="CD4511-3-!LE" endpinid="Node-34-0" pointList="-4,-160,-4,-108,4,-108" />
+
+<item itemtype="Connector" uid="Connector-116" startpinid="Node-34-2" endpinid="Ground-12-Gnd" pointList="4,-108,8,-108" />
+
+<item itemtype="Connector" uid="Connector-114" startpinid="Seven Segment-2-pin_commona" endpinid="Node-34-1" pointList="104,-152,104,-108,4,-108" />
+
+</circuit>

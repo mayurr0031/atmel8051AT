@@ -1,0 +1,3 @@
+".\Objects\blink.obj" 
+TO ".\Objects\blink" 
+PRINT(".\Listings\blink.m51")

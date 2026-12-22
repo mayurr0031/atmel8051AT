@@ -1,0 +1,46 @@
+C51 COMPILER V9.60.7.0   PRACTICE01                                                        08/22/2026 19:42:25 PAGE 1   
+
+
+C51 COMPILER V9.60.7.0, COMPILATION OF MODULE PRACTICE01
+OBJECT MODULE PLACED IN .\Objects\practice01.obj
+COMPILER INVOKED BY: D:\Keil C51\C51\BIN\C51.EXE practice01.c OPTIMIZE(8,SPEED) BROWSE DEBUG OBJECTEXTEND PRINT(.\Listin
+                    -gs\practice01.lst) TABS(2) OBJECT(.\Objects\practice01.obj)
+
+line level    source
+
+   1          #include <reg51.h>
+   2          void delay(){
+   3   1        volatile unsigned int j;
+   4   1        unsigned char i;
+   5   1        
+   6   1        for(i=0;i<105;i++){
+   7   2        for(j=0;j<600;j++){
+   8   3        }
+   9   2        }
+  10   1      }
+  11          void main(void)
+  12          {
+  13   1        unsigned char count;
+  14   1        P1 = 0x00;
+  15   1        while(1){
+  16   2        for(count=0;count<256;count++){
+  17   3        P1=~count;
+  18   3        delay();
+  19   3        }
+  20   2        
+  21   2      }
+  22   1      }
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =     52    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =   ----       2
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

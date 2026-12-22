@@ -1,0 +1,91 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="8051-1" mainComp="false" Show_id="true" Show_Val="false" Pos="4,-168" rotation="0" hflip="1" vflip="1" label="8051-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="12 MHz" Program="../../Keil C51/atmel8051AT/practice02/Objects/practice02.hex" Auto_Load="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Led" CircId="Led-25" mainComp="false" Show_id="false" Show_Val="false" Pos="-72,-208" rotation="360" hflip="1" vflip="1" label="Led-25" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Ground" CircId="Ground-36" mainComp="false" Show_id="false" Show_Val="false" Pos="-16,-64" rotation="0" hflip="1" vflip="1" label="Ground-36" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Led" CircId="Led-60" mainComp="false" Show_id="false" Show_Val="false" Pos="-72,-184" rotation="360" hflip="1" vflip="1" label="Led-60" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-62" mainComp="false" Show_id="false" Show_Val="false" Pos="-72,-156" rotation="360" hflip="1" vflip="1" label="Led-62" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-63" mainComp="false" Show_id="false" Show_Val="false" Pos="-72,-132" rotation="360" hflip="1" vflip="1" label="Led-63" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-64" mainComp="false" Show_id="false" Show_Val="false" Pos="-72,-108" rotation="360" hflip="1" vflip="1" label="Led-64" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-65" mainComp="false" Show_id="false" Show_Val="false" Pos="-72,-84" rotation="360" hflip="1" vflip="1" label="Led-65" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-66" mainComp="false" Show_id="false" Show_Val="false" Pos="-72,-60" rotation="360" hflip="1" vflip="1" label="Led-66" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Led" CircId="Led-67" mainComp="false" Show_id="false" Show_Val="false" Pos="-72,-36" rotation="360" hflip="1" vflip="1" label="Led-67" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Rail" CircId="Rail-75" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-92,-240" rotation="90" hflip="1" vflip="1" label="Rail-75" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Rail" CircId="Rail-35" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="88,-104" rotation="90" hflip="1" vflip="1" label="Rail-35" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Node" CircId="Node-68" mainComp="false" Pos="-88,-60" />
+
+<item itemtype="Node" CircId="Node-69" mainComp="false" Pos="-88,-84" />
+
+<item itemtype="Node" CircId="Node-70" mainComp="false" Pos="-88,-104" />
+
+<item itemtype="Node" CircId="Node-71" mainComp="false" Pos="-88,-132" />
+
+<item itemtype="Node" CircId="Node-72" mainComp="false" Pos="-88,-152" />
+
+<item itemtype="Node" CircId="Node-73" mainComp="false" Pos="-88,-184" />
+
+<item itemtype="Node" CircId="Node-76" mainComp="false" Pos="-88,-208" />
+
+<item itemtype="Connector" uid="Connector-158" startpinid="Led-67-lPin" endpinid="Node-68-0" pointList="-88,-36,-88,-60" />
+
+<item itemtype="Connector" uid="Connector-159" startpinid="Node-68-2" endpinid="Led-66-lPin" pointList="-88,-60,-88,-60" />
+
+<item itemtype="Connector" uid="Connector-161" startpinid="Node-68-1" endpinid="Node-69-0" pointList="-88,-60,-88,-84" />
+
+<item itemtype="Connector" uid="Connector-162" startpinid="Node-69-2" endpinid="Led-65-lPin" pointList="-88,-84,-88,-84" />
+
+<item itemtype="Connector" uid="Connector-164" startpinid="Node-69-1" endpinid="Node-70-0" pointList="-88,-84,-88,-104" />
+
+<item itemtype="Connector" uid="Connector-165" startpinid="Node-70-2" endpinid="Led-64-lPin" pointList="-88,-104,-88,-108" />
+
+<item itemtype="Connector" uid="Connector-167" startpinid="Node-70-1" endpinid="Node-71-0" pointList="-88,-104,-88,-132" />
+
+<item itemtype="Connector" uid="Connector-168" startpinid="Node-71-2" endpinid="Led-63-lPin" pointList="-88,-132,-88,-132" />
+
+<item itemtype="Connector" uid="Connector-170" startpinid="Node-71-1" endpinid="Node-72-0" pointList="-88,-132,-88,-152" />
+
+<item itemtype="Connector" uid="Connector-171" startpinid="Node-72-2" endpinid="Led-62-lPin" pointList="-88,-152,-88,-156" />
+
+<item itemtype="Connector" uid="Connector-173" startpinid="Led-60-lPin" endpinid="Node-73-0" pointList="-88,-184,-88,-184" />
+
+<item itemtype="Connector" uid="Connector-174" startpinid="Node-73-2" endpinid="Node-72-1" pointList="-88,-184,-88,-152" />
+
+<item itemtype="Connector" uid="Connector-175" startpinid="Rail-75-outnod" endpinid="Node-76-1" pointList="-92,-224,-92,-208,-88,-208" />
+
+<item itemtype="Connector" uid="Connector-176" startpinid="Led-25-lPin" endpinid="Node-76-0" pointList="-88,-208,-88,-208" />
+
+<item itemtype="Connector" uid="Connector-177" startpinid="Node-76-2" endpinid="Node-73-1" pointList="-88,-208,-88,-184" />
+
+<item itemtype="Connector" uid="Connector-178" startpinid="Led-25-rPin" endpinid="8051-1-PORT10" pointList="-56,-208,-4,-208,-4,-160" />
+
+<item itemtype="Connector" uid="Connector-179" startpinid="Led-60-rPin" endpinid="8051-1-PORT11" pointList="-56,-184,-12,-184,-12,-152,-4,-152" />
+
+<item itemtype="Connector" uid="Connector-180" startpinid="Led-62-rPin" endpinid="8051-1-PORT12" pointList="-56,-156,-20,-156,-20,-144,-4,-144" />
+
+<item itemtype="Connector" uid="Connector-181" startpinid="Led-63-rPin" endpinid="8051-1-PORT13" pointList="-56,-132,-4,-132,-4,-136" />
+
+<item itemtype="Connector" uid="Connector-184" startpinid="Led-64-rPin" endpinid="8051-1-PORT14" pointList="-56,-108,-56,-128,-4,-128" />
+
+<item itemtype="Connector" uid="Connector-185" startpinid="Led-65-rPin" endpinid="8051-1-PORT15" pointList="-56,-84,-48,-84,-48,-120,-4,-120" />
+
+<item itemtype="Connector" uid="Connector-186" startpinid="8051-1-PORT16" endpinid="Led-66-rPin" pointList="-4,-112,-44,-112,-44,-60,-56,-60" />
+
+<item itemtype="Connector" uid="Connector-188" startpinid="8051-1-RST" endpinid="Ground-36-Gnd" pointList="-4,-96,-16,-96,-16,-80" />
+
+<item itemtype="Connector" uid="Connector-187" startpinid="8051-1-PORT17" endpinid="Led-67-rPin" pointList="-4,-104,-36,-104,-36,-36,-56,-36" />
+
+<item itemtype="Connector" uid="Connector-80" startpinid="8051-1-PORTEEA" endpinid="Rail-35-outnod" pointList="60,-88,88,-88" />
+
+</circuit>

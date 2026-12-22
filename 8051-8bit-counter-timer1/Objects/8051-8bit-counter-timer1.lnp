@@ -1,0 +1,3 @@
+".\Objects\8051-8bit-counter-timer1.obj" 
+TO ".\Objects\8051-8bit-counter-timer1" 
+PRINT(".\Listings\8051-8bit-counter-timer1.m51")

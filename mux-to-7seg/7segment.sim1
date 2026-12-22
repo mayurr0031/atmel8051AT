@@ -1,0 +1,533 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Mux" CircId="Mux-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-316,-216" rotation="0" hflip="1" vflip="1" label="Mux-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Address_Bits="3 _bits" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Ground" CircId="Ground-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-164" rotation="0" hflip="1" vflip="1" label="Ground-11" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-26" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-344,-280" rotation="90" hflip="1" vflip="1" label="Rail-26" idLabPos="-5,-10" labelrot="-90" valLabPos="-14.6039,3.83008" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Subcircuit" CircId="74HC04-37" mainComp="false" Show_id="true" Show_Val="false" Pos="-416,-268" rotation="0" hflip="1" vflip="1" label="74HC04-37" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Seven Segment" CircId="Seven Segment-41" mainComp="false" Show_id="false" Show_Val="false" Pos="-136,-28" rotation="0" hflip="1" vflip="1" label="Seven Segment-41" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="true" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
+
+<item itemtype="Subcircuit" CircId="74HC04-47" mainComp="false" Show_id="true" Show_Val="false" Pos="-420,-72" rotation="0" hflip="1" vflip="1" label="74HC04-47" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Mux" CircId="Mux-48" mainComp="false" Show_id="false" Show_Val="false" Pos="-320,-20" rotation="0" hflip="1" vflip="1" label="Mux-48" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Address_Bits="3 _bits" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Rail" CircId="Rail-55" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-348,-84" rotation="90" hflip="1" vflip="1" label="Rail-55" idLabPos="-5,-10" labelrot="-90" valLabPos="-14.6039,3.83008" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-57" mainComp="false" Show_id="false" Show_Val="false" Pos="-288,-52" rotation="0" hflip="1" vflip="1" label="Ground-57" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-67" mainComp="false" Show_id="false" Show_Val="false" Pos="-364,24" rotation="0" hflip="1" vflip="1" label="Ground-67" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Mux" CircId="Mux-70" mainComp="false" Show_id="false" Show_Val="false" Pos="-304,152" rotation="0" hflip="1" vflip="1" label="Mux-70" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Address_Bits="3 _bits" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Ground" CircId="Ground-71" mainComp="false" Show_id="false" Show_Val="false" Pos="-348,196" rotation="0" hflip="1" vflip="1" label="Ground-71" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-72" mainComp="false" Show_id="false" Show_Val="false" Pos="-272,120" rotation="0" hflip="1" vflip="1" label="Ground-72" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-75" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-344,88" rotation="90" hflip="1" vflip="1" label="Rail-75" idLabPos="-5,-10" labelrot="-90" valLabPos="-14.6039,3.83008" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-77" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-256" rotation="0" hflip="1" vflip="1" label="Ground-77" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-88" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-336,256" rotation="90" hflip="1" vflip="1" label="Rail-88" idLabPos="-5,-10" labelrot="-90" valLabPos="-14.6039,3.83008" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-90" mainComp="false" Show_id="false" Show_Val="false" Pos="-272,288" rotation="0" hflip="1" vflip="1" label="Ground-90" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Mux" CircId="Mux-91" mainComp="false" Show_id="false" Show_Val="false" Pos="-304,320" rotation="0" hflip="1" vflip="1" label="Mux-91" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Address_Bits="3 _bits" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Ground" CircId="Ground-95" mainComp="false" Show_id="false" Show_Val="false" Pos="-348,364" rotation="0" hflip="1" vflip="1" label="Ground-95" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Subcircuit" CircId="74HC04-99" mainComp="false" Show_id="true" Show_Val="false" Pos="-420,280" rotation="0" hflip="1" vflip="1" label="74HC04-99" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Ground" CircId="Ground-106" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,548" rotation="0" hflip="1" vflip="1" label="Ground-106" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Mux" CircId="Mux-109" mainComp="false" Show_id="false" Show_Val="false" Pos="-308,504" rotation="0" hflip="1" vflip="1" label="Mux-109" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Address_Bits="3 _bits" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Ground" CircId="Ground-110" mainComp="false" Show_id="false" Show_Val="false" Pos="-276,472" rotation="0" hflip="1" vflip="1" label="Ground-110" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Subcircuit" CircId="74HC04-111" mainComp="false" Show_id="true" Show_Val="false" Pos="-424,472" rotation="0" hflip="1" vflip="1" label="74HC04-111" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Mux" CircId="Mux-120" mainComp="false" Show_id="false" Show_Val="false" Pos="-304,672" rotation="0" hflip="1" vflip="1" label="Mux-120" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Address_Bits="3 _bits" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Subcircuit" CircId="74HC04-121" mainComp="false" Show_id="true" Show_Val="false" Pos="-420,640" rotation="0" hflip="1" vflip="1" label="74HC04-121" idLabPos="-11.0184,-14.9916" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Rail" CircId="Rail-122" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-336,608" rotation="90" hflip="1" vflip="1" label="Rail-122" idLabPos="-5,-10" labelrot="-90" valLabPos="-14.6039,3.83008" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-125" mainComp="false" Show_id="false" Show_Val="false" Pos="-272,640" rotation="0" hflip="1" vflip="1" label="Ground-125" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-127" mainComp="false" Show_id="false" Show_Val="false" Pos="-348,716" rotation="0" hflip="1" vflip="1" label="Ground-127" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-139" mainComp="false" Show_id="false" Show_Val="false" Pos="-348,896" rotation="0" hflip="1" vflip="1" label="Ground-139" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Mux" CircId="Mux-140" mainComp="false" Show_id="false" Show_Val="false" Pos="-304,852" rotation="0" hflip="1" vflip="1" label="Mux-140" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Address_Bits="3 _bits" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" pd_n="1 _Gates" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Rail" CircId="Rail-142" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-336,788" rotation="90" hflip="1" vflip="1" label="Rail-142" idLabPos="-5,-10" labelrot="-90" valLabPos="-14.6039,3.83008" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Subcircuit" CircId="74HC04-144" mainComp="false" Show_id="true" Show_Val="false" Pos="-420,820" rotation="0" hflip="1" vflip="1" label="74HC04-144" idLabPos="-11.0184,-14.9916" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="Ground" CircId="Ground-145" mainComp="false" Show_id="false" Show_Val="false" Pos="-272,820" rotation="0" hflip="1" vflip="1" label="Ground-145" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Ground" CircId="Ground-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-128,28" rotation="0" hflip="1" vflip="1" label="Ground-3" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-18" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-756,-156" rotation="90" hflip="1" vflip="1" label="Rail-18" idLabPos="-5,-10" labelrot="-90" valLabPos="-14.7769,1.83468" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="SwitchDip" CircId="SwitchDip-7" mainComp="false" Show_id="false" Show_Val="false" Pos="-732,-112" rotation="0" hflip="1" vflip="1" label="SwitchDip-7" idLabPos="-16,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Size="4" Exclusive="false" CommonPin="false" State="241" />
+
+<item itemtype="Node" CircId="Node-12" mainComp="false" Pos="-352,-200" />
+
+<item itemtype="Node" CircId="Node-13" mainComp="false" Pos="-352,-192" />
+
+<item itemtype="Node" CircId="Node-16" mainComp="false" Pos="-348,-224" />
+
+<item itemtype="Node" CircId="Node-27" mainComp="false" Pos="-348,-240" />
+
+<item itemtype="Node" CircId="Node-40" mainComp="false" Pos="-368,-196" />
+
+<item itemtype="Node" CircId="Node-59" mainComp="false" Pos="-348,-52" />
+
+<item itemtype="Node" CircId="Node-60" mainComp="false" Pos="-348,-44" />
+
+<item itemtype="Node" CircId="Node-62" mainComp="false" Pos="-428,-112" />
+
+<item itemtype="Node" CircId="Node-68" mainComp="false" Pos="-364,4" />
+
+<item itemtype="Node" CircId="Node-69" mainComp="false" Pos="-364,-4" />
+
+<item itemtype="Node" CircId="Node-78" mainComp="false" Pos="-348,168" />
+
+<item itemtype="Node" CircId="Node-79" mainComp="false" Pos="-348,172" />
+
+<item itemtype="Node" CircId="Node-80" mainComp="false" Pos="-344,120" />
+
+<item itemtype="Node" CircId="Node-81" mainComp="false" Pos="-344,144" />
+
+<item itemtype="Node" CircId="Node-82" mainComp="false" Pos="-344,136" />
+
+<item itemtype="Node" CircId="Node-83" mainComp="false" Pos="-588,-112" />
+
+<item itemtype="Node" CircId="Node-84" mainComp="false" Pos="-584,52" />
+
+<item itemtype="Node" CircId="Node-85" mainComp="false" Pos="-576,44" />
+
+<item itemtype="Node" CircId="Node-86" mainComp="false" Pos="-568,36" />
+
+<item itemtype="Node" CircId="Node-87" mainComp="false" Pos="-348,340" />
+
+<item itemtype="Node" CircId="Node-92" mainComp="false" Pos="-348,336" />
+
+<item itemtype="Node" CircId="Node-96" mainComp="false" Pos="-584,228" />
+
+<item itemtype="Node" CircId="Node-97" mainComp="false" Pos="-576,220" />
+
+<item itemtype="Node" CircId="Node-98" mainComp="false" Pos="-568,212" />
+
+<item itemtype="Node" CircId="Node-100" mainComp="false" Pos="-588,128" />
+
+<item itemtype="Node" CircId="Node-101" mainComp="false" Pos="-368,288" />
+
+<item itemtype="Node" CircId="Node-102" mainComp="false" Pos="-444,288" />
+
+<item itemtype="Node" CircId="Node-103" mainComp="false" Pos="-336,296" />
+
+<item itemtype="Node" CircId="Node-105" mainComp="false" Pos="-352,520" />
+
+<item itemtype="Node" CircId="Node-108" mainComp="false" Pos="-352,524" />
+
+<item itemtype="Node" CircId="Node-112" mainComp="false" Pos="-364,480" />
+
+<item itemtype="Node" CircId="Node-113" mainComp="false" Pos="-364,496" />
+
+<item itemtype="Node" CircId="Node-114" mainComp="false" Pos="-352,512" />
+
+<item itemtype="Node" CircId="Node-115" mainComp="false" Pos="-588,288" />
+
+<item itemtype="Node" CircId="Node-116" mainComp="false" Pos="-584,400" />
+
+<item itemtype="Node" CircId="Node-117" mainComp="false" Pos="-576,392" />
+
+<item itemtype="Node" CircId="Node-118" mainComp="false" Pos="-568,380" />
+
+<item itemtype="Node" CircId="Node-126" mainComp="false" Pos="-348,688" />
+
+<item itemtype="Node" CircId="Node-129" mainComp="false" Pos="-348,692" />
+
+<item itemtype="Node" CircId="Node-130" mainComp="false" Pos="-336,656" />
+
+<item itemtype="Node" CircId="Node-132" mainComp="false" Pos="-348,680" />
+
+<item itemtype="Node" CircId="Node-133" mainComp="false" Pos="-588,480" />
+
+<item itemtype="Node" CircId="Node-134" mainComp="false" Pos="-584,580" />
+
+<item itemtype="Node" CircId="Node-135" mainComp="false" Pos="-576,572" />
+
+<item itemtype="Node" CircId="Node-136" mainComp="false" Pos="-568,564" />
+
+<item itemtype="Node" CircId="Node-137" mainComp="false" Pos="-348,868" />
+
+<item itemtype="Node" CircId="Node-143" mainComp="false" Pos="-348,872" />
+
+<item itemtype="Node" CircId="Node-148" mainComp="false" Pos="-336,828" />
+
+<item itemtype="Node" CircId="Node-149" mainComp="false" Pos="-348,860" />
+
+<item itemtype="Node" CircId="Node-150" mainComp="false" Pos="-336,836" />
+
+<item itemtype="Node" CircId="Node-151" mainComp="false" Pos="-588,648" />
+
+<item itemtype="Node" CircId="Node-152" mainComp="false" Pos="-584,744" />
+
+<item itemtype="Node" CircId="Node-153" mainComp="false" Pos="-576,740" />
+
+<item itemtype="Node" CircId="Node-154" mainComp="false" Pos="-568,728" />
+
+<item itemtype="Node" CircId="Node-157" mainComp="false" Pos="-356,480" />
+
+<item itemtype="Node" CircId="Node-66" mainComp="false" Pos="-568,-136" />
+
+<item itemtype="Node" CircId="Node-65" mainComp="false" Pos="-576,-128" />
+
+<item itemtype="Node" CircId="Node-64" mainComp="false" Pos="-584,-120" />
+
+<item itemtype="Node" CircId="Node-61" mainComp="false" Pos="-716,-112" />
+
+<item itemtype="Node" CircId="Node-21" mainComp="false" Pos="-756,-120" />
+
+<item itemtype="Node" CircId="Node-20" mainComp="false" Pos="-756,-128" />
+
+<item itemtype="Node" CircId="Node-19" mainComp="false" Pos="-756,-136" />
+
+<item itemtype="Node" CircId="Node-181" mainComp="false" Pos="-368,648" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="Mux-1-in6" endpinid="Node-12-1" pointList="-340,-200,-352,-200" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="Mux-1-in7" endpinid="Node-13-1" pointList="-340,-192,-352,-192" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="Node-12-2" endpinid="Node-13-0" pointList="-352,-200,-352,-192" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="Node-13-2" endpinid="Ground-11-Gnd" pointList="-352,-192,-352,-180" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="Mux-1-in3" endpinid="Node-16-1" pointList="-340,-224,-348,-224" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="Node-16-2" endpinid="Mux-1-in4" pointList="-348,-224,-348,-216,-340,-216" />
+
+<item itemtype="Connector" uid="Connector-55" startpinid="Rail-26-outnod" endpinid="Node-27-1" pointList="-344,-264,-344,-240,-348,-240" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="Mux-1-in1" endpinid="Node-27-0" pointList="-340,-240,-348,-240" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="Node-27-2" endpinid="Node-16-0" pointList="-348,-240,-348,-224" />
+
+<item itemtype="Connector" uid="Connector-86" startpinid="74HC04-37-1Y" endpinid="Mux-1-in0" pointList="-376,-260,-352,-260,-352,-248,-340,-248" />
+
+<item itemtype="Connector" uid="Connector-87" startpinid="Mux-1-in5" endpinid="Node-12-0" pointList="-340,-208,-352,-208,-352,-200" />
+
+<item itemtype="Connector" uid="Connector-88" startpinid="74HC04-37-1A" endpinid="Node-40-1" pointList="-424,-260,-436,-260,-436,-196,-368,-196" />
+
+<item itemtype="Connector" uid="Connector-90" startpinid="Node-40-2" endpinid="Mux-1-in2" pointList="-368,-196,-368,-232,-340,-232" />
+
+<item itemtype="Connector" uid="Connector-127" startpinid="Mux-48-in11" endpinid="Ground-57-Gnd" pointList="-312,-68,-288,-68" />
+
+<item itemtype="Connector" uid="Connector-133" startpinid="Mux-1-out0" endpinid="Seven Segment-41-pin_a" pointList="-292,-240,-160,-240,-160,-52" />
+
+<item itemtype="Connector" uid="Connector-134" startpinid="Mux-48-out0" endpinid="Seven Segment-41-pin_b" pointList="-296,-44,-160,-44" />
+
+<item itemtype="Connector" uid="Connector-140" startpinid="Mux-48-in0" endpinid="Node-59-0" pointList="-344,-52,-348,-52" />
+
+<item itemtype="Connector" uid="Connector-141" startpinid="Node-59-2" endpinid="Rail-55-outnod" pointList="-348,-52,-348,-68" />
+
+<item itemtype="Connector" uid="Connector-142" startpinid="Mux-48-in4" endpinid="Node-60-1" pointList="-344,-20,-352,-20,-352,-44,-348,-44" />
+
+<item itemtype="Connector" uid="Connector-143" startpinid="Node-59-1" endpinid="Node-60-0" pointList="-348,-52,-348,-44" />
+
+<item itemtype="Connector" uid="Connector-144" startpinid="Node-60-2" endpinid="Mux-48-in1" pointList="-348,-44,-344,-44" />
+
+<item itemtype="Connector" uid="Connector-148" startpinid="74HC04-47-1Y" endpinid="Mux-48-in2" pointList="-380,-64,-364,-64,-364,-36,-344,-36" />
+
+<item itemtype="Connector" uid="Connector-149" startpinid="Mux-48-in3" endpinid="Node-62-1" pointList="-344,-28,-376,-28,-376,-112,-428,-112" />
+
+<item itemtype="Connector" uid="Connector-151" startpinid="Node-62-2" endpinid="74HC04-47-1A" pointList="-428,-112,-428,-64" />
+
+<item itemtype="Connector" uid="Connector-167" startpinid="Mux-48-in7" endpinid="Node-68-0" pointList="-344,4,-364,4" />
+
+<item itemtype="Connector" uid="Connector-168" startpinid="Node-68-2" endpinid="Ground-67-Gnd" pointList="-364,4,-364,8" />
+
+<item itemtype="Connector" uid="Connector-169" startpinid="Mux-48-in6" endpinid="Node-69-1" pointList="-344,-4,-364,-4" />
+
+<item itemtype="Connector" uid="Connector-170" startpinid="Mux-48-in5" endpinid="Node-69-0" pointList="-344,-12,-364,-12,-364,-4" />
+
+<item itemtype="Connector" uid="Connector-171" startpinid="Node-69-2" endpinid="Node-68-1" pointList="-364,-4,-364,4" />
+
+<item itemtype="Connector" uid="Connector-179" startpinid="Mux-70-in11" endpinid="Ground-72-Gnd" pointList="-296,104,-272,104" />
+
+<item itemtype="Connector" uid="Connector-185" startpinid="Mux-1-in11" endpinid="Ground-77-Gnd" pointList="-308,-264,-308,-272,-292,-272" />
+
+<item itemtype="Connector" uid="Connector-187" startpinid="Mux-70-in6" endpinid="Node-78-1" pointList="-328,168,-348,168" />
+
+<item itemtype="Connector" uid="Connector-188" startpinid="Mux-70-in5" endpinid="Node-78-0" pointList="-328,160,-348,160,-348,168" />
+
+<item itemtype="Connector" uid="Connector-190" startpinid="Mux-70-in7" endpinid="Node-79-1" pointList="-328,176,-348,176,-348,172" />
+
+<item itemtype="Connector" uid="Connector-191" startpinid="Node-78-2" endpinid="Node-79-0" pointList="-348,168,-348,172" />
+
+<item itemtype="Connector" uid="Connector-192" startpinid="Node-79-2" endpinid="Ground-71-Gnd" pointList="-348,172,-348,180" />
+
+<item itemtype="Connector" uid="Connector-198" startpinid="Rail-75-outnod" endpinid="Node-80-0" pointList="-344,104,-344,120" />
+
+<item itemtype="Connector" uid="Connector-199" startpinid="Node-80-2" endpinid="Mux-70-in0" pointList="-344,120,-328,120" />
+
+<item itemtype="Connector" uid="Connector-200" startpinid="Mux-70-in3" endpinid="Node-81-1" pointList="-328,144,-344,144" />
+
+<item itemtype="Connector" uid="Connector-202" startpinid="Node-81-2" endpinid="Mux-70-in4" pointList="-344,144,-344,152,-328,152" />
+
+<item itemtype="Connector" uid="Connector-203" startpinid="Mux-70-in2" endpinid="Node-82-1" pointList="-328,136,-344,136" />
+
+<item itemtype="Connector" uid="Connector-204" startpinid="Node-80-1" endpinid="Node-82-0" pointList="-344,120,-344,136" />
+
+<item itemtype="Connector" uid="Connector-205" startpinid="Node-82-2" endpinid="Node-81-0" pointList="-344,136,-344,144" />
+
+<item itemtype="Connector" uid="Connector-208" startpinid="Node-83-2" endpinid="Node-62-0" pointList="-588,-112,-428,-112" />
+
+<item itemtype="Connector" uid="Connector-209" startpinid="Mux-70-out0" endpinid="Seven Segment-41-pin_c" pointList="-280,128,-204,128,-204,-36,-160,-36" />
+
+<item itemtype="Connector" uid="Connector-212" startpinid="Node-84-2" endpinid="Mux-48-in8" pointList="-584,52,-312,52,-312,28" />
+
+<item itemtype="Connector" uid="Connector-215" startpinid="Node-85-2" endpinid="Mux-48-in9" pointList="-576,44,-320,44,-320,28" />
+
+<item itemtype="Connector" uid="Connector-218" startpinid="Node-86-2" endpinid="Mux-48-in10" pointList="-568,36,-328,36,-328,28" />
+
+<item itemtype="Connector" uid="Connector-220" startpinid="Mux-91-in11" endpinid="Ground-90-Gnd" pointList="-296,272,-272,272" />
+
+<item itemtype="Connector" uid="Connector-222" startpinid="Node-87-2" endpinid="Ground-95-Gnd" pointList="-348,340,-348,348" />
+
+<item itemtype="Connector" uid="Connector-225" startpinid="Mux-91-in5" endpinid="Node-92-0" pointList="-328,328,-348,328,-348,336" />
+
+<item itemtype="Connector" uid="Connector-226" startpinid="Node-92-2" endpinid="Node-87-0" pointList="-348,336,-348,340" />
+
+<item itemtype="Connector" uid="Connector-234" startpinid="Mux-91-in6" endpinid="Node-92-1" pointList="-328,336,-348,336" />
+
+<item itemtype="Connector" uid="Connector-236" startpinid="Mux-91-in7" endpinid="Node-87-1" pointList="-328,344,-348,344,-348,340" />
+
+<item itemtype="Connector" uid="Connector-241" startpinid="Node-84-1" endpinid="Node-96-0" pointList="-584,52,-584,228" />
+
+<item itemtype="Connector" uid="Connector-242" startpinid="Node-96-2" endpinid="Mux-70-in8" pointList="-584,228,-296,228,-296,200" />
+
+<item itemtype="Connector" uid="Connector-244" startpinid="Node-85-1" endpinid="Node-97-0" pointList="-576,44,-576,220" />
+
+<item itemtype="Connector" uid="Connector-245" startpinid="Node-97-2" endpinid="Mux-70-in9" pointList="-576,220,-304,220,-304,200" />
+
+<item itemtype="Connector" uid="Connector-247" startpinid="Node-86-1" endpinid="Node-98-0" pointList="-568,36,-568,212" />
+
+<item itemtype="Connector" uid="Connector-248" startpinid="Node-98-2" endpinid="Mux-70-in10" pointList="-568,212,-312,212,-312,200" />
+
+<item itemtype="Connector" uid="Connector-250" startpinid="Node-83-1" endpinid="Node-100-0" pointList="-588,-112,-588,128" />
+
+<item itemtype="Connector" uid="Connector-251" startpinid="Node-100-2" endpinid="Mux-70-in1" pointList="-588,128,-328,128" />
+
+<item itemtype="Connector" uid="Connector-253" startpinid="Node-101-1" endpinid="Mux-91-in3" pointList="-368,288,-368,312,-328,312" />
+
+<item itemtype="Connector" uid="Connector-254" startpinid="74HC04-99-1Y" endpinid="Node-101-0" pointList="-380,288,-368,288" />
+
+<item itemtype="Connector" uid="Connector-255" startpinid="Node-101-2" endpinid="Mux-91-in0" pointList="-368,288,-328,288" />
+
+<item itemtype="Connector" uid="Connector-256" startpinid="Node-102-1" endpinid="Mux-91-in2" pointList="-444,288,-444,264,-356,264,-356,304,-328,304" />
+
+<item itemtype="Connector" uid="Connector-258" startpinid="Node-102-2" endpinid="74HC04-99-1A" pointList="-444,288,-428,288" />
+
+<item itemtype="Connector" uid="Connector-260" startpinid="Mux-91-in1" endpinid="Node-103-1" pointList="-328,296,-336,296" />
+
+<item itemtype="Connector" uid="Connector-261" startpinid="Rail-88-outnod" endpinid="Node-103-0" pointList="-336,272,-336,296" />
+
+<item itemtype="Connector" uid="Connector-262" startpinid="Node-103-2" endpinid="Mux-91-in4" pointList="-336,296,-336,320,-328,320" />
+
+<item itemtype="Connector" uid="Connector-263" startpinid="Mux-91-out0" endpinid="Seven Segment-41-pin_d" pointList="-280,296,-184,296,-184,-28,-160,-28" />
+
+<item itemtype="Connector" uid="Connector-264" startpinid="Node-105-2" endpinid="Node-108-0" pointList="-352,520,-352,524" />
+
+<item itemtype="Connector" uid="Connector-265" startpinid="Mux-109-in6" endpinid="Node-105-1" pointList="-332,520,-352,520" />
+
+<item itemtype="Connector" uid="Connector-267" startpinid="Node-108-2" endpinid="Ground-106-Gnd" pointList="-352,524,-352,532" />
+
+<item itemtype="Connector" uid="Connector-272" startpinid="Mux-109-in11" endpinid="Ground-110-Gnd" pointList="-300,456,-276,456" />
+
+<item itemtype="Connector" uid="Connector-277" startpinid="Mux-109-in7" endpinid="Node-108-1" pointList="-332,528,-352,528,-352,524" />
+
+<item itemtype="Connector" uid="Connector-281" startpinid="Mux-109-out0" endpinid="Seven Segment-41-pin_e" pointList="-284,480,-176,480,-176,-20,-160,-20" />
+
+<item itemtype="Connector" uid="Connector-287" startpinid="74HC04-111-1Y" endpinid="Node-112-0" pointList="-384,480,-364,480" />
+
+<item itemtype="Connector" uid="Connector-289" startpinid="Mux-109-in3" endpinid="Node-113-1" pointList="-332,496,-364,496" />
+
+<item itemtype="Connector" uid="Connector-290" startpinid="Mux-109-in4" endpinid="Node-113-0" pointList="-332,504,-364,504,-364,496" />
+
+<item itemtype="Connector" uid="Connector-291" startpinid="Node-113-2" endpinid="Node-112-1" pointList="-364,496,-364,480" />
+
+<item itemtype="Connector" uid="Connector-292" startpinid="Mux-109-in2" endpinid="Node-114-1" pointList="-332,488,-352,488,-352,512" />
+
+<item itemtype="Connector" uid="Connector-293" startpinid="Mux-109-in5" endpinid="Node-114-0" pointList="-332,512,-352,512" />
+
+<item itemtype="Connector" uid="Connector-294" startpinid="Node-114-2" endpinid="Node-105-0" pointList="-352,512,-352,520" />
+
+<item itemtype="Connector" uid="Connector-296" startpinid="Node-100-1" endpinid="Node-115-0" pointList="-588,128,-588,288" />
+
+<item itemtype="Connector" uid="Connector-297" startpinid="Node-115-2" endpinid="Node-102-0" pointList="-588,288,-444,288" />
+
+<item itemtype="Connector" uid="Connector-299" startpinid="Node-96-1" endpinid="Node-116-0" pointList="-584,228,-584,400" />
+
+<item itemtype="Connector" uid="Connector-300" startpinid="Node-116-2" endpinid="Mux-91-in8" pointList="-584,400,-296,400,-296,368" />
+
+<item itemtype="Connector" uid="Connector-302" startpinid="Node-97-1" endpinid="Node-117-0" pointList="-576,220,-576,392" />
+
+<item itemtype="Connector" uid="Connector-303" startpinid="Node-117-2" endpinid="Mux-91-in9" pointList="-576,392,-576,388,-304,388,-304,368" />
+
+<item itemtype="Connector" uid="Connector-305" startpinid="Node-98-1" endpinid="Node-118-0" pointList="-568,212,-568,380" />
+
+<item itemtype="Connector" uid="Connector-306" startpinid="Node-118-2" endpinid="Mux-91-in10" pointList="-568,380,-312,380,-312,368" />
+
+<item itemtype="Connector" uid="Connector-310" startpinid="Mux-120-in6" endpinid="Node-126-1" pointList="-328,688,-348,688" />
+
+<item itemtype="Connector" uid="Connector-311" startpinid="Mux-120-in7" endpinid="Node-129-1" pointList="-328,696,-348,696,-348,692" />
+
+<item itemtype="Connector" uid="Connector-314" startpinid="Mux-120-in11" endpinid="Ground-125-Gnd" pointList="-296,624,-272,624" />
+
+<item itemtype="Connector" uid="Connector-321" startpinid="Node-129-2" endpinid="Ground-127-Gnd" pointList="-348,692,-348,700" />
+
+<item itemtype="Connector" uid="Connector-323" startpinid="Node-126-2" endpinid="Node-129-0" pointList="-348,688,-348,692" />
+
+<item itemtype="Connector" uid="Connector-332" startpinid="Rail-122-outnod" endpinid="Node-130-0" pointList="-336,624,-336,656" />
+
+<item itemtype="Connector" uid="Connector-333" startpinid="Node-130-2" endpinid="Mux-120-in2" pointList="-336,656,-328,656" />
+
+<item itemtype="Connector" uid="Connector-337" startpinid="Mux-120-in1" endpinid="Node-132-1" pointList="-328,648,-348,648,-348,680" />
+
+<item itemtype="Connector" uid="Connector-338" startpinid="Mux-120-in5" endpinid="Node-132-0" pointList="-328,680,-348,680" />
+
+<item itemtype="Connector" uid="Connector-339" startpinid="Node-132-2" endpinid="Node-126-0" pointList="-348,680,-348,688" />
+
+<item itemtype="Connector" uid="Connector-342" startpinid="Node-115-1" endpinid="Node-133-0" pointList="-588,288,-588,480" />
+
+<item itemtype="Connector" uid="Connector-343" startpinid="Node-133-2" endpinid="74HC04-111-1A" pointList="-588,480,-432,480" />
+
+<item itemtype="Connector" uid="Connector-345" startpinid="Node-116-1" endpinid="Node-134-0" pointList="-584,400,-584,580" />
+
+<item itemtype="Connector" uid="Connector-346" startpinid="Node-134-2" endpinid="Mux-109-in8" pointList="-584,580,-300,580,-300,552" />
+
+<item itemtype="Connector" uid="Connector-348" startpinid="Node-117-1" endpinid="Node-135-0" pointList="-576,392,-576,572" />
+
+<item itemtype="Connector" uid="Connector-349" startpinid="Node-135-2" endpinid="Mux-109-in9" pointList="-576,572,-308,572,-308,552" />
+
+<item itemtype="Connector" uid="Connector-351" startpinid="Node-118-1" endpinid="Node-136-0" pointList="-568,380,-568,564" />
+
+<item itemtype="Connector" uid="Connector-352" startpinid="Node-136-2" endpinid="Mux-109-in10" pointList="-568,564,-316,564,-316,552" />
+
+<item itemtype="Connector" uid="Connector-363" startpinid="Mux-140-in11" endpinid="Ground-145-Gnd" pointList="-296,804,-272,804" />
+
+<item itemtype="Connector" uid="Connector-365" startpinid="Node-137-2" endpinid="Node-143-0" pointList="-348,868,-348,872" />
+
+<item itemtype="Connector" uid="Connector-366" startpinid="Mux-140-in6" endpinid="Node-137-1" pointList="-328,868,-348,868" />
+
+<item itemtype="Connector" uid="Connector-367" startpinid="Mux-140-in7" endpinid="Node-143-1" pointList="-328,876,-348,876,-348,872" />
+
+<item itemtype="Connector" uid="Connector-368" startpinid="Node-143-2" endpinid="Ground-139-Gnd" pointList="-348,872,-348,880" />
+
+<item itemtype="Connector" uid="Connector-380" startpinid="Rail-142-outnod" endpinid="Node-148-0" pointList="-336,804,-336,828" />
+
+<item itemtype="Connector" uid="Connector-381" startpinid="Node-148-2" endpinid="Mux-140-in1" pointList="-336,828,-328,828" />
+
+<item itemtype="Connector" uid="Connector-382" startpinid="Mux-140-in0" endpinid="Node-149-1" pointList="-328,820,-348,820,-348,860" />
+
+<item itemtype="Connector" uid="Connector-383" startpinid="Mux-140-in5" endpinid="Node-149-0" pointList="-328,860,-348,860" />
+
+<item itemtype="Connector" uid="Connector-384" startpinid="Node-149-2" endpinid="Node-137-0" pointList="-348,860,-348,868" />
+
+<item itemtype="Connector" uid="Connector-385" startpinid="Node-150-1" endpinid="Mux-140-in4" pointList="-336,836,-336,852,-328,852" />
+
+<item itemtype="Connector" uid="Connector-386" startpinid="Mux-140-in2" endpinid="Node-150-0" pointList="-328,836,-336,836" />
+
+<item itemtype="Connector" uid="Connector-387" startpinid="Node-150-2" endpinid="Node-148-1" pointList="-336,836,-336,828" />
+
+<item itemtype="Connector" uid="Connector-388" startpinid="74HC04-144-1Y" endpinid="Mux-140-in3" pointList="-380,828,-360,828,-360,844,-328,844" />
+
+<item itemtype="Connector" uid="Connector-389" startpinid="Node-151-1" endpinid="74HC04-144-1A" pointList="-588,648,-588,828,-428,828" />
+
+<item itemtype="Connector" uid="Connector-390" startpinid="Node-133-1" endpinid="Node-151-0" pointList="-588,480,-588,648" />
+
+<item itemtype="Connector" uid="Connector-391" startpinid="Node-151-2" endpinid="74HC04-121-1A" pointList="-588,648,-428,648" />
+
+<item itemtype="Connector" uid="Connector-392" startpinid="Node-152-1" endpinid="Mux-140-in8" pointList="-584,744,-584,924,-296,924,-296,900" />
+
+<item itemtype="Connector" uid="Connector-393" startpinid="Node-134-1" endpinid="Node-152-0" pointList="-584,580,-584,744" />
+
+<item itemtype="Connector" uid="Connector-394" startpinid="Node-152-2" endpinid="Mux-120-in8" pointList="-584,744,-296,744,-296,720" />
+
+<item itemtype="Connector" uid="Connector-395" startpinid="Node-153-1" endpinid="Mux-140-in9" pointList="-576,740,-576,920,-304,920,-304,900" />
+
+<item itemtype="Connector" uid="Connector-396" startpinid="Node-135-1" endpinid="Node-153-0" pointList="-576,572,-576,740" />
+
+<item itemtype="Connector" uid="Connector-397" startpinid="Node-153-2" endpinid="Mux-120-in9" pointList="-576,740,-304,740,-304,720" />
+
+<item itemtype="Connector" uid="Connector-398" startpinid="Node-154-1" endpinid="Mux-140-in10" pointList="-568,728,-568,912,-312,912,-312,900" />
+
+<item itemtype="Connector" uid="Connector-399" startpinid="Node-136-1" endpinid="Node-154-0" pointList="-568,564,-568,728" />
+
+<item itemtype="Connector" uid="Connector-400" startpinid="Node-154-2" endpinid="Mux-120-in10" pointList="-568,728,-568,736,-312,736,-312,720" />
+
+<item itemtype="Connector" uid="Connector-408" startpinid="Mux-120-out0" endpinid="Seven Segment-41-pin_f" pointList="-280,648,-172,648,-172,-12,-160,-12" />
+
+<item itemtype="Connector" uid="Connector-409" startpinid="Seven Segment-41-pin_g" endpinid="Mux-140-out0" pointList="-160,-4,-160,828,-280,828" />
+
+<item itemtype="Connector" uid="Connector-410" startpinid="Mux-109-in0" endpinid="Node-157-1" pointList="-332,472,-356,472,-356,480" />
+
+<item itemtype="Connector" uid="Connector-411" startpinid="Node-112-2" endpinid="Node-157-0" pointList="-364,480,-356,480" />
+
+<item itemtype="Connector" uid="Connector-412" startpinid="Node-157-2" endpinid="Mux-109-in1" pointList="-356,480,-332,480" />
+
+<item itemtype="Connector" uid="Connector-184" startpinid="Seven Segment-41-pin_commona" endpinid="Ground-3-Gnd" pointList="-128,4,-128,12" />
+
+<item itemtype="Connector" uid="Connector-217" startpinid="Node-66-1" endpinid="Node-86-0" pointList="-568,-136,-568,36" />
+
+<item itemtype="Connector" uid="Connector-214" startpinid="Node-65-1" endpinid="Node-85-0" pointList="-576,-128,-576,44" />
+
+<item itemtype="Connector" uid="Connector-211" startpinid="Node-64-1" endpinid="Node-84-0" pointList="-584,-120,-584,52" />
+
+<item itemtype="Connector" uid="Connector-207" startpinid="Node-61-1" endpinid="Node-83-0" pointList="-716,-112,-588,-112" />
+
+<item itemtype="Connector" uid="Connector-164" startpinid="Node-66-2" endpinid="Mux-1-in10" pointList="-568,-136,-324,-136,-324,-168" />
+
+<item itemtype="Connector" uid="Connector-163" startpinid="SwitchDip-7-switch0-pinN" endpinid="Node-66-0" pointList="-716,-136,-568,-136" />
+
+<item itemtype="Connector" uid="Connector-161" startpinid="Node-65-2" endpinid="Mux-1-in9" pointList="-576,-128,-316,-128,-316,-168" />
+
+<item itemtype="Connector" uid="Connector-160" startpinid="SwitchDip-7-switch1-pinN" endpinid="Node-65-0" pointList="-716,-128,-576,-128" />
+
+<item itemtype="Connector" uid="Connector-158" startpinid="Node-64-2" endpinid="Mux-1-in8" pointList="-584,-120,-308,-120,-308,-168" />
+
+<item itemtype="Connector" uid="Connector-157" startpinid="SwitchDip-7-switch2-pinN" endpinid="Node-64-0" pointList="-716,-120,-584,-120" />
+
+<item itemtype="Connector" uid="Connector-147" startpinid="Node-61-2" endpinid="Node-40-0" pointList="-716,-112,-716,-196,-368,-196" />
+
+<item itemtype="Connector" uid="Connector-146" startpinid="SwitchDip-7-switch3-pinN" endpinid="Node-61-0" pointList="-716,-112,-716,-112" />
+
+<item itemtype="Connector" uid="Connector-39" startpinid="Node-21-2" endpinid="SwitchDip-7-switch3-pinP" pointList="-756,-120,-756,-112,-740,-112" />
+
+<item itemtype="Connector" uid="Connector-38" startpinid="Node-20-2" endpinid="Node-21-0" pointList="-756,-128,-756,-120" />
+
+<item itemtype="Connector" uid="Connector-37" startpinid="Node-21-1" endpinid="SwitchDip-7-switch2-pinP" pointList="-756,-120,-740,-120" />
+
+<item itemtype="Connector" uid="Connector-35" startpinid="Node-19-2" endpinid="Node-20-0" pointList="-756,-136,-756,-128" />
+
+<item itemtype="Connector" uid="Connector-34" startpinid="Node-20-1" endpinid="SwitchDip-7-switch1-pinP" pointList="-756,-128,-740,-128" />
+
+<item itemtype="Connector" uid="Connector-32" startpinid="Rail-18-outnod" endpinid="Node-19-0" pointList="-756,-140,-756,-136" />
+
+<item itemtype="Connector" uid="Connector-31" startpinid="Node-19-1" endpinid="SwitchDip-7-switch0-pinP" pointList="-756,-136,-740,-136" />
+
+<item itemtype="Connector" uid="Connector-474" startpinid="Node-130-1" endpinid="Mux-120-in4" pointList="-336,656,-336,672,-328,672" />
+
+<item itemtype="Connector" uid="Connector-475" startpinid="Node-181-1" endpinid="Mux-120-in3" pointList="-368,648,-368,664,-328,664" />
+
+<item itemtype="Connector" uid="Connector-476" startpinid="74HC04-121-1Y" endpinid="Node-181-0" pointList="-380,648,-368,648" />
+
+<item itemtype="Connector" uid="Connector-477" startpinid="Node-181-2" endpinid="Mux-120-in0" pointList="-368,648,-368,640,-328,640" />
+
+</circuit>

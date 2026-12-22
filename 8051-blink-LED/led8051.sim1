@@ -1,0 +1,25 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="8051-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-160,-272" rotation="0" hflip="1" vflip="1" label="8051-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="12 MHz" Program="Objects/blink.hex" Auto_Load="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Resistor" CircId="Resistor-7" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-240,-288" rotation="0" hflip="1" vflip="1" label="Resistor-7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="330 Ω" />
+
+<item itemtype="Led" CircId="Led-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-192,-288" rotation="0" hflip="1" vflip="1" label="Led-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="false" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Rail" CircId="Rail-14" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-264,-312" rotation="90" hflip="1" vflip="1" label="Rail-14" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-15" mainComp="false" Show_id="false" Show_Val="false" Pos="-196,-176" rotation="0" hflip="1" vflip="1" label="Ground-15" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-16" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-84,-212" rotation="90" hflip="1" vflip="1" label="Rail-16" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="Rail-14-outnod" endpinid="Resistor-7-lPin" pointList="-264,-296,-264,-288,-256,-288" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="Resistor-7-rPin" endpinid="Led-9-lPin" pointList="-224,-288,-208,-288" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="Led-9-rPin" endpinid="8051-1-PORT10" pointList="-176,-288,-176,-264,-168,-264" />
+
+<item itemtype="Connector" uid="Connector-29" startpinid="Ground-15-Gnd" endpinid="8051-1-RST" pointList="-196,-192,-196,-200,-168,-200" />
+
+<item itemtype="Connector" uid="Connector-30" startpinid="8051-1-PORTEEA" endpinid="Rail-16-outnod" pointList="-104,-192,-84,-192,-84,-196" />
+
+</circuit>

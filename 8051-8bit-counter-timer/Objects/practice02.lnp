@@ -1,0 +1,3 @@
+".\Objects\8051-8bit-counter-timer-delay.obj" 
+TO ".\Objects\practice02" 
+PRINT(".\Listings\practice02.m51")
